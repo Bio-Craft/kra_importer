@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+
+id = "kra_importer"
+version = "1.0.0"
+name = "Krita KRA Importer"
+tagline = "Import Krita stills, layers, and animation sequences into Blender"
+maintainer = "BioCraft"
+type = "add-on"
+
+tags = ["Import-Export", "Object"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+[permissions]
+files = "Import Krita documents from disk"
